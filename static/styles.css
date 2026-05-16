@@ -1,0 +1,264 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  background-color: #fafaf8;
+  color: #1d1d1f;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.gradio-container {
+  max-width: 100% !important;
+  background-color: #fafaf8 !important;
+}
+
+#sidebar {
+  background-color: #f5f4f1;
+  padding: 28px 22px;
+  border-right: 1px solid #e8e6e1;
+  min-height: 100vh;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 0 4px;
+  gap: 0;
+}
+
+#logo-img {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  margin-right: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+#logo-img img {
+  width: 36px !important;
+  height: 36px !important;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1d1d1f;
+  letter-spacing: 0.04em;
+}
+
+.sidebar-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  border: none !important;
+  background: none !important;
+  font-size: 14px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  border-radius: 8px !important;
+  color: #6e6e73 !important;
+  font-weight: 400 !important;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-btn.active,
+.sidebar-btn:hover {
+  background-color: #eeece7 !important;
+  color: #1d1d1f !important;
+  font-weight: 500 !important;
+}
+
+#main-chat {
+  padding: 24px 48px;
+  background-color: #fafaf8;
+}
+
+#chat-header {
+  text-align: center;
+  margin-top: 6vh;
+  margin-bottom: 44px;
+}
+
+#chat-header-title {
+  font-size: 44px;
+  font-weight: 700;
+  color: #1d1d1f;
+  letter-spacing: 0.02em;
+}
+
+#chat-header-subtitle {
+  font-size: 14px;
+  color: #86868b;
+  margin-top: 12px;
+  font-weight: 400;
+}
+
+#chatbot {
+  box-shadow: none !important;
+  border: none !important;
+  background-color: transparent !important;
+}
+
+#chatbot > div {
+  padding: 0 80px;
+}
+
+.message-bubble-user {
+  background: #eeeeec !important;
+  color: #1d1d1f !important;
+  border: none !important;
+  border-radius: 18px 18px 4px 18px !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  padding: 14px 20px !important;
+}
+
+.message-bubble-bot {
+  background: #ffffff !important;
+  color: #1d1d1f !important;
+  border: 1px solid #e8e6e1 !important;
+  border-radius: 18px 18px 18px 4px !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  padding: 14px 20px !important;
+}
+
+#suggestion-row {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.suggestion-btn {
+  background-color: #ffffff !important;
+  border: 1px solid #e8e6e1 !important;
+  padding: 10px 22px !important;
+  border-radius: 22px !important;
+  cursor: pointer;
+  color: #1d1d1f !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  transition: all 0.25s ease;
+}
+
+.suggestion-btn:hover {
+  background-color: #f5f4f1 !important;
+  border-color: #d1cec5 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+#input-container-wrapper {
+  margin-top: 32px;
+}
+
+#input-container {
+  border: 1px solid #e8e6e1 !important;
+  border-radius: 28px !important;
+  background-color: #ffffff !important;
+  padding: 4px 4px 4px 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+#input-container:focus-within {
+  border-color: #86868b !important;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.04);
+}
+
+#input-container textarea,
+#input-container input {
+  background: transparent !important;
+  border: none !important;
+  color: #1d1d1f !important;
+  font-size: 15px !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 10px 0 !important;
+}
+
+#input-container textarea::placeholder,
+#input-container input::placeholder {
+  color: #aeaeaf !important;
+}
+
+#input-container button {
+  background: #1d1d1f !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  color: #ffffff !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.2s ease, transform 0.2s ease;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+#input-container button:hover {
+  background: #3a3a3c !important;
+  transform: scale(1.04);
+}
+
+footer {
+  display: none !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1cec5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aeaeaf;
+}
+
+::selection {
+  background: rgba(0, 0, 0, 0.08);
+  color: #1d1d1f;
+}
+
+.gradio-container .prose a {
+  color: #0055cc !important;
+}
+
+.gradio-container .prose code {
+  background: #f5f4f1 !important;
+  color: #d14 !important;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.gradio-container .prose pre {
+  background: #f5f4f1 !important;
+  border: 1px solid #e8e6e1;
+  border-radius: 12px;
+}
+
+.gradio-container .prose pre code {
+  background: transparent !important;
+  color: #1d1d1f !important;
+}
